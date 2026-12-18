@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Tomate
+GenericName=Pomodoro-Timer
+Comment=Pomodoro-Timer: 19 min Arbeit, 19 min Pause
+Exec=tomate
+Icon=tomate
+Terminal=false
+Categories=Utility;
+Keywords=pomodoro;timer;focus;tomate;
+StartupWMClass=Tomate

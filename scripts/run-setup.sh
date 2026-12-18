@@ -38,6 +38,12 @@ bash "$SCRIPT_DIR/setup-symlinks.sh"
 
 echo ""
 echo "-------------------------------------------------"
+echo "Schritt 3b: Tomate (Pomodoro-Timer) installieren"
+echo "-------------------------------------------------"
+runuser -u "$TARGET_USER" -- bash -lc "bash \"$SCRIPT_DIR/../apps/tomate/install.sh\""
+
+echo ""
+echo "-------------------------------------------------"
 echo "Schritt 4: Systemumgebung konfigurieren"
 echo "-------------------------------------------------"
 bash "$SCRIPT_DIR/configure-environment.sh"

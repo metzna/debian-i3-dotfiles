@@ -13,6 +13,7 @@ Dotfiles und Setup-Scripts für eine frische Debian i3-Installation.
 - **Notizen**: Obsidian
 - **GTK Theme**: Arc-Dark + Papirus-Dark Icons
 - **Autotiling**: [better_autotile](vendor/better-autotile-c) (wird aus vendortem Quellcode gebaut)
+- **Pomodoro-Timer**: [Tomate](apps/tomate) (eigene App, mit Anzeige in der i3-Leiste)
 - Weitere Tools: rofi, dunst, thunar, picom, nitrogen, arandr, ...
 
 ## Bootstrap auf einer frischen Debian-Installation
@@ -69,6 +70,8 @@ config/         Konfigurationsdateien (werden per Symlink eingebunden)
   firefox/      userChrome.css
   bashrc        Shell-Konfiguration
   gitconfig     Git-Konfiguration
+apps/
+  tomate/       Pomodoro-Timer (wird per apps/tomate/install.sh verlinkt)
 data/           Wallpaper und andere statische Dateien
 scripts/        Setup-Scripts
 vendor/
