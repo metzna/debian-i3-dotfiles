@@ -9,6 +9,9 @@
 		"LSP-clangd",
 		"LSP-pylsp",
 		"Package Control",
+		"Pretty JSON",
 		"Quarto",
+		"SublimeLinter",
+		"TreeSitter",
 	],
 }

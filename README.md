@@ -61,6 +61,7 @@ bash ~/.dotfiles/debian-i3-dotfiles/scripts/setup-firefox.sh
 ```
 config/         Konfigurationsdateien (werden per Symlink eingebunden)
   i3/           i3 Window Manager
+  i3status/     Statusleiste (inkl. Tomate-Pomodoro-Anzeige)
   rofi/         Rofi App-Launcher
   alacritty/    Terminal
   sublime-text/ Sublime Text Packages/User

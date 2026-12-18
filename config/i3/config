@@ -52,6 +52,7 @@ exec --no-startup-id nm-applet
 exec --no-startup-id xfce4-clipman --daemon
 # exec --no-startup-id autotiling
 exec --no-startup-id xset -b
+exec --no-startup-id xset s off s noblank -dpms
 
 exec --no-startup-id dropbox stop
 exec_always --no-startup-id better_autotile
